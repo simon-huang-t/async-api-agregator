@@ -1,0 +1,12 @@
+[project]
+name = "async-api-aggregator"
+version = "0.1.0"
+description = "Demonstrate async I/O by concurrently fetching and aggregating public REST API data"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.9.0",
+]
+
+[tool.uv]
+dev-dependencies = []
